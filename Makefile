@@ -15,6 +15,7 @@ start:
 lint:
 	pnpm --silent run lint
 	pnpm --silent run format:check
+	mise exec -- jactionlint
 
 lint-fix:
 	pnpm --silent run lint:fix
