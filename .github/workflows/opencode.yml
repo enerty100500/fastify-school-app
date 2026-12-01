@@ -35,7 +35,7 @@ jobs:
       - name: Run OpenCode
         uses: anomalyco/opencode/github@f4e363c8295fa90a03dddc451882fffe8fbce357 # v1.19.6
         env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENCODE_API_KEY: ${{ secrets.OPENAI_API_KEY }}
         with:
-          model: openai/gpt-6-luna
+          model: opencode/gpt-6-luna
           mentions: /oc,/opencode
