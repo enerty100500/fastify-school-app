@@ -37,5 +37,5 @@ jobs:
         env:
           OPENCODE_API_KEY: ${{ secrets.OPENAI_API_KEY }}
         with:
-          model: opencode/gpt-6-luna
+          model: opencode/deepseek-v4.1-flash-free
           mentions: /oc,/opencode
